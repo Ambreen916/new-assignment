@@ -1,0 +1,20 @@
+h1{
+    color: rgb(14, 14, 126);
+    font-size: 36px;
+}
+ul{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 500;
+}
+
+@media screen and (max-width: 414px){
+   h1{
+    font-size: 12px;
+    color:red;
+   } 
+
+   ul{
+    font-weight: 0;
+    font-size: 12px;
+   }
+}
